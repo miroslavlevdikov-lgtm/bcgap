@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">B&amp;C Gap</string>
+
+    <!-- shared -->
+    <string name="price">£%1$.2f</string>
+
+    <!-- categories -->
+    <string name="product_category_sneakers_title">Sneakers</string>
+    <string name="product_category_boots_title">Boots</string>
+    <string name="product_category_sandals_title">Sandals</string>
+    <string name="product_category_loafers_title">Loafers</string>
+
+    <!-- top bar titles -->
+    <string name="top_bar_home_title">B&amp;C Gap</string>
+    <string name="top_bar_shop_title">Shop</string>
+    <string name="top_bar_cart_title">Your Cart</string>
+    <string name="top_bar_checkout_title">Checkout</string>
+    <string name="top_bar_orders_title">Your Orders</string>
+    <string name="top_bar_settings_title">Settings</string>
+    <string name="top_bar_product_details_title">Details</string>
+    <string name="top_bar_article_details_title">Article</string>
+
+    <!-- bottom bar navigation item titles -->
+    <string name="bottom_bar_nav_item_home_title">Home</string>
+    <string name="bottom_bar_nav_item_shop_title">Shop</string>
+    <string name="bottom_bar_nav_item_cart_title">Cart</string>
+    <string name="bottom_bar_nav_item_orders_title">Orders</string>
+    <string name="bottom_bar_nav_item_settings_title">Settings</string>
+
+    <!-- onboarding screen -->
+    <string name="page_1_title">Premium Quality</string>
+    <string name="page_2_title">Expert Craftsmanship</string>
+    <string name="page_3_title">Trusted Shop</string>
+    <string name="page_1_description">Premium footwear built for durability and everyday comfort.</string>
+    <string name="page_2_description">Expertly designed shoes crafted to match your style.</string>
+    <string name="page_3_description">Trusted by thousands for quality service and top-tier footwear.</string>
+    <string name="next_button_title">Next</string>
+    <string name="start_button_title">Start</string>
+    <string name="skip_button_title">Skip</string>
+
+    <!-- products screen -->
+    <string name="products_state_empty_primary_text">No products available</string>
+
+    <!-- product details screen -->
+    <string name="product_details_state_empty_primary_text">No information available for this product</string>
+    <string name="product_image_description">Product image</string>
+    <string name="button_add_to_cart_label">Add to Cart</string>
+    <string name="description_label">Description</string>
+    <string name="product_details_select_size_label">Select Size</string>
+
+    <!-- cart screen -->
+    <string name="cart_state_empty_primary_text">Nothing in your cart yet</string>
+    <string name="button_place_order_label">Place Order • £%1$.2f</string>
+    <string name="increase_quantity_icon_description">Increase quantity</string>
+    <string name="decrease_quantity_icon_description">Decrease quantity</string>
+    <string name="delete_item_icon_description">Delete item</string>
+
+    <!-- orders screen -->
+    <string name="orders_state_empty_primary_text">You have no orders yet</string>
+    <string name="order_number">Order #%1$s</string>
+    <string name="order_customer">Customer: %1$s %2$s</string>
+
+    <!-- checkout screen -->
+    <string name="checkout_text_field_first_name">First Name</string>
+    <string name="checkout_text_field_last_name">Last Name</string>
+    <string name="checkout_text_field_email">Email</string>
+    <string name="button_confirm_order_label">Confirm Order</string>
+
+    <!-- checkout dialog -->
+    <string name="checkout_dialog_title">Order Confirmed</string>
+    <string name="checkout_dialog_order_number">Order number: #%1$s</string>
+    <string name="checkout_dialog_processing_message">Your order will be processed within 24 hours.</string>
+
+    <!-- settings screen -->
+    <string name="settings_screen_version_label">Version</string>
+    <string name="app_version">2.0.0</string>
+    <string name="settings_copyright">© 2026 B&amp;C Gap. All rights reserved.</string>
+
+    <!-- clear cart dialog -->
+    <string name="clear_cart_dialog_title">Clear cart?</string>
+    <string name="clear_card_dialog_text">Are you sure you want to remove all items from your cart?</string>
+    <string name="button_confirm_clear_cart_title">Confirm</string>
+    <string name="button_cancel_clear_cart_title">Cancel</string>
+
+    <!-- home screen -->
+    <string name="button_learn_more_label">Learn More</string>
+    <string name="home_banner_title">Discover Your Style</string>
+    <string name="home_banner_text">Explore our exclusive collections and find the perfect fit for your lifestyle.</string>
+    <string name="home_button_explore_collections">Explore Collections</string>
+</resources>
